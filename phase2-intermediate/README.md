@@ -136,3 +136,6 @@ When triggered, GitHub spins up a **fresh virtual machine** (ubuntu-latest) — 
 - **CI trigger on push/PR**: automated quality gate — broken code can't slip through unnoticed
 - **GitHub runner**: ephemeral VM that checks out your code and runs jobs in a clean environment
 - **Job dependencies (`needs`)**: enforce order — lint and test must pass before build runs
+
+## GitHub Actions CI
+This project uses GitHub Actions to run linting, tests, and Docker image builds.
