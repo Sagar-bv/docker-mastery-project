@@ -3,11 +3,11 @@ name: Phase 2 - CI (lint, test, build)
 # Trigger on every push and pull request touching this phase's folder
 on:
   push:
-    branches: ["main"]
+    branches: ["phase2-ci"]
     paths:
       - "phase2-intermediate/**"
   pull_request:
-    branches: ["main"]
+    branches: ["phase2-ci"]
     paths:
       - "phase2-intermediate/**"
 
